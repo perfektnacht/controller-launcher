@@ -19,6 +19,16 @@
     "action": "heroic --console",
     "install": "omarchy-launch-floating-terminal-with-presentation omarchy-install-gaming-heroic"
   },
+  "epic": {
+    "icon": "EpicGamesLauncher",
+    "glyph": "",
+    "accent": "",
+    "label": "Epic",
+    "sublabel": "",
+    "installed": "command -v EpicGamesLauncher >/dev/null 2>&1",
+    "action": "EpicGamesLauncher",
+    "install": "omarchy-launch-floating-terminal-with-presentation omarchy-install-gaming-epic"
+  },
   "battlenet": {
     "icon": "battle-net",
     "glyph": "",
